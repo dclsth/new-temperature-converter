@@ -1,0 +1,76 @@
+#utama {
+    min-height: 95vh;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column; 
+}
+
+body {
+    background:linear-gradient(grey, white,grey);
+}
+ 
+h2 {
+    font-size: 2.5em;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+
+}
+
+#nilai {
+    font-size: 1.75em;
+    margin-bottom: 20px;
+}
+
+#jenis1 {
+    margin: 15px;
+    padding: 5px;
+    font-size: 1.25em;
+    width: 150px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    border-radius: 10px;
+}
+
+#jenis2{
+    margin-right: 15px;
+    padding: 5px;
+    font-size: 1.25em;
+    width: 150px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    border-radius:10px;
+}
+
+#hitung button {
+    border:none;
+    cursor: pointer;
+    font-size: 1.5em;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(62, 62, 62);
+    box-shadow: 4px 5px 3px rgb(0, 0, 0);
+    color: white;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+#hitung button:hover{
+    background-color: rgba(78, 78, 78, 0.635);
+    transform: translateY(-4px);
+    box-shadow: 6px 8px 3px rgb(0, 0, 0);;
+}
+
+#convert {
+    display:flex;
+    align-items: center;
+}
+
+#panah {
+    margin-right: 15px;
+    font-size: 1.75em;
+
+}
+
+#jawaban {
+    margin-top: 30px;
+    font-size: 2.5em;
+    font-family: 'Courier New', Courier, monospace;
+}
